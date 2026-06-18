@@ -48,7 +48,7 @@ export function StickyCta() {
         </a>
         <Link
           href="/contact"
-          className="flex items-center justify-center gap-2 rounded-sm bg-rouge py-3 text-sm font-medium text-blanc transition-colors hover:bg-rouge-vif"
+          className="flex items-center justify-center gap-2 rounded-sm bg-ocre py-3 text-sm font-semibold text-noir transition-colors hover:bg-sable"
         >
           Devis gratuit
           <span aria-hidden>→</span>
