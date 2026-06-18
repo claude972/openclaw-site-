@@ -21,6 +21,11 @@ const BUDGETS = [
 
 type Errors = Partial<Record<"name" | "phone" | "email" | "city" | "consent", string>>;
 
+/**
+ * Formulaire optimisé conversion : téléphone obligatoire, email optionnel.
+ * En Martinique, 90% des leads qualifiés passent par téléphone/WhatsApp.
+ */
+
 export function ContactForm() {
   const [form, setForm] = useState({
     name: "",

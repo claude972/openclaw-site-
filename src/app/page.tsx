@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { HeroSlider } from "@/components/hero-slider";
+import { TrustBar } from "@/components/trust-bar";
 import { Reveal } from "@/components/reveal";
 import { SectionHeader, CtaBand } from "@/components/sections";
 import { ServiceCard, ProjectCard } from "@/components/cards";
@@ -41,6 +42,7 @@ export default function Home() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
       />
       <HeroSlider />
+      <TrustBar />
 
       {/* Manifeste / positionnement */}
       <section className="container-om py-24 md:py-32">

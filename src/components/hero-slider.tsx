@@ -164,31 +164,24 @@ export function HeroSlider() {
               href="/contact"
               className="inline-flex items-center gap-2 rounded-sm bg-rouge px-7 py-3.5 text-sm font-medium text-blanc transition-colors hover:bg-rouge-vif"
             >
-              Demander un devis
+              Devis gratuit — 48h
               <span aria-hidden>→</span>
             </Link>
-            <Link
-              href="/realisations"
+            <a
+              href={SITE.contact.phoneHref}
               className="inline-flex items-center gap-2 rounded-sm border border-ligne-claire px-7 py-3.5 text-sm text-craie transition-colors hover:border-craie hover:bg-noir/40"
             >
-              Voir nos réalisations
-            </Link>
+              <PhoneIcon />
+              {SITE.contact.phoneDisplay}
+            </a>
           </div>
 
           <p className="mt-5 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-beton">
-            <span className="text-craie">Devis gratuit</span>
+            <span className="text-craie">✅ Garantie décennale</span>
             <span aria-hidden className="text-beton-2">·</span>
-            <span>Réponse sous 48 h</span>
+            <span>200+ chantiers livrés</span>
             <span aria-hidden className="text-beton-2">·</span>
-            <span>
-              ou appelez le{" "}
-              <a
-                href={SITE.contact.phoneHref}
-                className="font-medium text-craie link-underline"
-              >
-                {SITE.contact.phoneDisplay}
-              </a>
-            </span>
+            <span>Martinique & Caraïbe</span>
           </p>
         </div>
       </div>
@@ -254,5 +247,13 @@ export function HeroSlider() {
         <span className="h-9 w-[1px] bg-gradient-to-b from-craie/60 to-transparent" />
       </div>
     </section>
+  );
+}
+
+function PhoneIcon() {
+  return (
+    <svg aria-hidden width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z" />
+    </svg>
   );
 }

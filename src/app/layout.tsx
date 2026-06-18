@@ -5,6 +5,7 @@ import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { CookieBanner } from "@/components/cookie-banner";
 import { StickyCta } from "@/components/sticky-cta";
+import { WhatsAppFloat } from "@/components/whatsapp-float";
 import { SITE } from "@/lib/site";
 
 const spaceGrotesk = Space_Grotesk({
@@ -115,6 +116,7 @@ export default function RootLayout({
         <main id="contenu">{children}</main>
         <SiteFooter />
         <StickyCta />
+        <WhatsAppFloat />
         <CookieBanner />
       </body>
     </html>
