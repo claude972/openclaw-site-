@@ -71,22 +71,22 @@ export type Slide = {
 
 export const SLIDES: Slide[] = [
   {
-    src: "/hero/hero-cannelure.jpg?v=2",
-    video: "/video/hero-cannelure.mp4?v=2",
-    alt: "Mur en panneau cannelé et banc suspendu, finition microciment et éclairage LED indirect",
-    kicker: "Réalisation · Agencement",
-    title: "La matière brute,",
-    titleAccent: "sublimée",
-    text: "Panneaux cannelés, banc suspendu et lumière indirecte : une réalisation tout en sobriété et précision.",
-  },
-  {
-    src: "/hero/hero-escalier.jpg",
-    video: "/video/hero-escalier.mp4?v=2",
-    alt: "Escalier à nez de marche LED, ambiance haut de gamme",
+    src: "/sections/escalier-led-poster.jpg",
+    video: "/video/realisation-escalier.mp4",
+    alt: "Réalisation Om² : escalier avec nez de marche LED, ambiance design",
     kicker: "Réalisation · Éclairage",
     title: "La lumière,",
     titleAccent: "notre signature",
     text: "Nez de marche en rubans LED : un escalier qui devient la pièce maîtresse du lieu.",
+  },
+  {
+    src: "/sections/realisation-cannelure-poster.jpg",
+    video: "/video/realisation-cannelure.mp4",
+    alt: "Réalisation Om² : mur cannelé et banc suspendu, finition microciment",
+    kicker: "Réalisation · Agencement",
+    title: "La matière brute,",
+    titleAccent: "sublimée",
+    text: "Panneaux cannelés, banc suspendu et lumière indirecte : une réalisation tout en sobriété et précision.",
   },
   {
     src: "/hero/hero-archi.jpg",
@@ -105,15 +105,6 @@ export const SLIDES: Slide[] = [
     title: "Du gros œuvre",
     titleAccent: "aux finitions",
     text: "Nous pilotons chaque chantier de A à Z, avec la rigueur d'une entreprise générale.",
-  },
-  {
-    src: "/hero/hero-paysage.jpg",
-    video: "/video/hero-paysage.mp4",
-    alt: "Littoral de la Martinique au coucher du soleil, mer turquoise et montagnes volcaniques",
-    kicker: "Martinique",
-    title: "Notre île,",
-    titleAccent: "notre terrain",
-    text: "Ancrés en Martinique, nous connaissons le terrain, le climat et les matières qui durent.",
   },
 ];
 

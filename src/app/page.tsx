@@ -212,14 +212,14 @@ export default function Home() {
       <VideoSlider
         items={[
           {
-            src: "/video/escalier-led.mp4",
-            poster: "/sections/escalier-led.jpg",
+            src: "/video/realisation-escalier.mp4",
+            poster: "/sections/escalier-led-poster.jpg",
             label: "Escalier LED",
             sublabel: "Éclairage & agencement",
           },
           {
-            src: "/video/realisation-cannelure.mp4?v=2",
-            poster: "/sections/realisation-cannelure.jpg?v=2",
+            src: "/video/realisation-cannelure.mp4",
+            poster: "/sections/realisation-cannelure-poster.jpg",
             label: "Mur cannelé & banc suspendu",
             sublabel: "Microciment & cove LED",
           },
