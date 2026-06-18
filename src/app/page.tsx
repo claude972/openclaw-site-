@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { HeroEditorial } from "@/components/hero-editorial";
+import { HeroSlider } from "@/components/hero-slider";
 import { TrustBar } from "@/components/trust-bar";
 import { Reveal } from "@/components/reveal";
 import { SectionHeader, CtaBand } from "@/components/sections";
@@ -41,7 +41,7 @@ export default function Home() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
       />
-      <HeroEditorial />
+      <HeroSlider />
       <TrustBar />
 
       {/* Manifeste / positionnement */}

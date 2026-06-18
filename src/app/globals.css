@@ -2,33 +2,29 @@
 
 /* ============================================================
    Om² — Rénovation & Agencement · Design System
-   Charte : noir / rouge / or · Playfair Display · DM Sans · JetBrains Mono
+   Charte : noir / rouge / béton · Space Grotesk · Inter · JetBrains Mono
    ============================================================ */
 
 @theme {
   /* Couleurs marque */
-  --color-noir: #080808;
+  --color-noir: #0a0a0a;
   --color-noir-pur: #000000;
-  --color-anthracite: #111111;
+  --color-anthracite: #141414;
   --color-anthracite-2: #1a1a1a;
   --color-surface: #16181d;
-  --color-rouge: #b71214;
-  --color-rouge-vif: #d42127;
-  --color-rouge-sombre: #8a0e10;
-  --color-ocre: #c4956a;
-  --color-sable: #d4b896;
-  --color-or: #bf9b6a;
-  --color-craie: #f8f5f0;
+  --color-rouge: #cc0001;
+  --color-rouge-vif: #e4151b;
+  --color-rouge-sombre: #a30001;
+  --color-craie: #fefefe;
   --color-blanc: #ffffff;
   --color-beton: #8a8a88;
   --color-beton-2: #6a6a6a;
-  --color-ligne: #222222;
-  --color-ligne-claire: #333333;
-  --color-terre: #4a3028;
+  --color-ligne: #2a2a2a;
+  --color-ligne-claire: #353535;
 
   /* Typographies */
-  --font-display: var(--font-playfair), "Playfair Display", Georgia, serif;
-  --font-body: var(--font-dm-sans), "DM Sans", system-ui, sans-serif;
+  --font-display: var(--font-space-grotesk), "Space Grotesk", sans-serif;
+  --font-body: var(--font-inter), "Inter", sans-serif;
   --font-mono: var(--font-jetbrains), "JetBrains Mono", monospace;
 
   /* Rayons */
