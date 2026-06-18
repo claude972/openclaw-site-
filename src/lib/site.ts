@@ -71,8 +71,17 @@ export type Slide = {
 
 export const SLIDES: Slide[] = [
   {
+    src: "/sections/realisation-cannelure-poster.jpg",
+    video: "/video/realisation-cannelure-1080p.mp4",
+    alt: "Réalisation Om² : mur cannelé et banc suspendu, finition microciment",
+    kicker: "Réalisation · Agencement",
+    title: "La matière brute,",
+    titleAccent: "sublimée",
+    text: "Panneaux cannelés, banc suspendu et lumière indirecte : une réalisation tout en sobriété et précision.",
+  },
+  {
     src: "/sections/escalier-led-poster.jpg",
-    video: "/video/realisation-escalier.mp4",
+    video: "/video/realisation-escalier-1080p.mp4",
     alt: "Réalisation Om² : escalier avec nez de marche LED, ambiance design",
     kicker: "Réalisation · Éclairage",
     title: "La lumière,",
@@ -80,13 +89,13 @@ export const SLIDES: Slide[] = [
     text: "Nez de marche en rubans LED : un escalier qui devient la pièce maîtresse du lieu.",
   },
   {
-    src: "/sections/realisation-cannelure-poster.jpg",
-    video: "/video/realisation-cannelure.mp4",
-    alt: "Réalisation Om² : mur cannelé et banc suspendu, finition microciment",
-    kicker: "Réalisation · Agencement",
-    title: "La matière brute,",
-    titleAccent: "sublimée",
-    text: "Panneaux cannelés, banc suspendu et lumière indirecte : une réalisation tout en sobriété et précision.",
+    src: "/hero/hero-cannelure.jpg",
+    video: "/video/matiere.mp4",
+    alt: "Meuble blanc laqué sur-mesure, finitions premium, agencement intérieur design",
+    kicker: "Réalisation · Menuiserie",
+    title: "Le sur-mesure,",
+    titleAccent: "jusqu'au détail",
+    text: "Meuble blanc laqué, façades sans poignée, ajusté au millimètre pour sublimer chaque espace.",
   },
   {
     src: "/hero/hero-archi.jpg",
@@ -100,7 +109,7 @@ export const SLIDES: Slide[] = [
   {
     src: "/hero/hero-btp.jpg",
     video: "/video/hero-btp.mp4",
-    alt: "Chantier de construction moderne en Martinique avec grue, au coucher du soleil",
+    alt: "Chantier de construction moderne en Martinique, au coucher du soleil",
     kicker: "Notre métier",
     title: "Du gros œuvre",
     titleAccent: "aux finitions",

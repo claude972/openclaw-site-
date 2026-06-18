@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Syne, Plus_Jakarta_Sans, JetBrains_Mono } from "next/font/google";
+import { Space_Grotesk, Inter, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
@@ -8,17 +8,17 @@ import { StickyCta } from "@/components/sticky-cta";
 import { WhatsAppFloat } from "@/components/whatsapp-float";
 import { SITE } from "@/lib/site";
 
-const syne = Syne({
-  variable: "--font-syne",
+const spaceGrotesk = Space_Grotesk({
+  variable: "--font-space-grotesk",
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
+  weight: ["400", "500", "600", "700"],
   display: "swap",
 });
 
-const satoshi = Plus_Jakarta_Sans({
-  variable: "--font-satoshi",
+const inter = Inter({
+  variable: "--font-inter",
   subsets: ["latin"],
-  weight: ["400", "500", "700"],
+  weight: ["400", "500", "600"],
   display: "swap",
 });
 
@@ -99,7 +99,7 @@ export default function RootLayout({
   return (
     <html
       lang="fr"
-      className={`${syne.variable} ${satoshi.variable} ${jetbrains.variable} antialiased`}
+      className={`${spaceGrotesk.variable} ${inter.variable} ${jetbrains.variable} antialiased`}
     >
       <body className="min-h-dvh">
         <script
