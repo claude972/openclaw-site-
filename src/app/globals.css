@@ -1,0 +1,260 @@
+@import "tailwindcss";
+
+/* ============================================================
+   Om² — Rénovation & Agencement · Design System
+   Charte : noir / rouge / béton · Space Grotesk · Inter · JetBrains Mono
+   ============================================================ */
+
+@theme {
+  /* Couleurs marque */
+  --color-noir: #0a0a0a;
+  --color-noir-pur: #000000;
+  --color-anthracite: #141414;
+  --color-anthracite-2: #1a1a1a;
+  --color-surface: #16181d;
+  --color-rouge: #cc0001;
+  --color-rouge-vif: #e4151b;
+  --color-rouge-sombre: #a30001;
+  --color-craie: #fefefe;
+  --color-blanc: #ffffff;
+  --color-beton: #8a8a88;
+  --color-beton-2: #6a6a6a;
+  --color-ligne: #2a2a2a;
+  --color-ligne-claire: #353535;
+
+  /* Typographies */
+  --font-display: var(--font-space-grotesk), "Space Grotesk", sans-serif;
+  --font-body: var(--font-inter), "Inter", sans-serif;
+  --font-mono: var(--font-jetbrains), "JetBrains Mono", monospace;
+
+  /* Rayons */
+  --radius-sm: 4px;
+  --radius: 8px;
+  --radius-lg: 14px;
+
+  /* Largeur conteneur */
+  --breakpoint-3xl: 1600px;
+}
+
+/* ---------------------------------------------------------- */
+@layer base {
+  * {
+    border-color: var(--color-ligne);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background: var(--color-noir);
+    color: var(--color-craie);
+    font-family: var(--font-body);
+    line-height: 1.65;
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+
+  ::selection {
+    background: var(--color-rouge);
+    color: var(--color-blanc);
+  }
+
+  /* Focus accessible (WCAG 2.2) */
+  :focus-visible {
+    outline: 2px solid var(--color-rouge-vif);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  /* Scrollbar discrète */
+  ::-webkit-scrollbar {
+    width: 11px;
+    height: 11px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--color-noir);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-ligne);
+    border-radius: 99px;
+    border: 3px solid var(--color-noir);
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--color-beton-2);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+    }
+  }
+}
+
+/* ---------------------------------------------------------- */
+@layer components {
+  .container-om {
+    width: 100%;
+    max-width: 1280px;
+    margin-inline: auto;
+    padding-inline: 1.5rem;
+  }
+  @media (min-width: 768px) {
+    .container-om {
+      padding-inline: 2.5rem;
+    }
+  }
+
+  /* Sur-titre technique (mono, lettrage large) */
+  .eyebrow {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--color-rouge);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.85rem;
+  }
+  .eyebrow::before {
+    content: "";
+    width: 26px;
+    height: 1px;
+    background: var(--color-rouge);
+    display: inline-block;
+  }
+  .eyebrow .num {
+    color: var(--color-beton-2);
+  }
+
+  .mono {
+    font-family: var(--font-mono);
+  }
+
+  /* Lien souligné animé */
+  .link-underline {
+    position: relative;
+  }
+  .link-underline::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -2px;
+    height: 1px;
+    width: 100%;
+    background: currentColor;
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.35s cubic-bezier(0.65, 0, 0.35, 1);
+  }
+  .link-underline:hover::after {
+    transform: scaleX(1);
+    transform-origin: left;
+  }
+
+  /* Trame béton subtile */
+  .grain {
+    background-image: radial-gradient(
+      circle at 1px 1px,
+      rgba(255, 255, 255, 0.035) 1px,
+      transparent 0
+    );
+    background-size: 4px 4px;
+  }
+}
+
+/* ---------------------------------------------------------- */
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .fluid-display {
+    font-size: clamp(2.75rem, 8vw, 8rem);
+    letter-spacing: -0.04em;
+    line-height: 0.95;
+  }
+  .fluid-h2 {
+    font-size: clamp(1.9rem, 4.5vw, 3rem);
+  }
+
+  /* Apparition au scroll (utilisée par <Reveal/>). */
+  .reveal {
+    opacity: 0;
+    transform: translateY(26px);
+    transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+      transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    will-change: opacity, transform;
+  }
+  .reveal.is-in {
+    opacity: 1;
+    transform: none;
+  }
+  /* Sans JavaScript (crawler / JS désactivé) : tout reste visible. */
+  @media (scripting: none) {
+    .reveal {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  @keyframes om-kenburns {
+    0% {
+      transform: scale(1.06) translate(0, 0);
+    }
+    100% {
+      transform: scale(1.16) translate(-1.5%, -1.5%);
+    }
+  }
+  .animate-kenburns {
+    animation: om-kenburns 9s ease-out forwards;
+  }
+  /* Variante en boucle (stand-in « motion » avant la vidéo) */
+  .animate-kenburns-loop {
+    animation: om-kenburns 16s ease-in-out infinite alternate;
+  }
+
+  @keyframes om-fadein {
+    from {
+      opacity: 0;
+      transform: translateY(14px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  .animate-fadein {
+    animation: om-fadein 0.9s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+
+  /* Barre de progression des indicateurs du slider */
+  @keyframes om-progress {
+    from {
+      transform: scaleX(0);
+    }
+    to {
+      transform: scaleX(1);
+    }
+  }
+}
